@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Practica 4- Moroyoqui Valeria</title>
+</head>
+<body>
+	<h1>Formularios</h1>
+	<h2>por: Valeria Moroyoqui 602</h2>
+	<p>Los formularios son campos que permiten capturar informacion por parte del usuario que permitiria a nuesro sitio interactuar</p>
+	<hr>
+	<h3> Este es un ejemplo de formulario</h3>
+
+	<form>
+		
+		<label>Nombre:</label>
+		<input type="text" name="nombre" maxlength="100" placeholder="Nombre Completo" required>
+		<br>
+		<label>Correo Electronico:</label>
+		<input type="email" name="correo" placeholder="escribe correo" required>
+		<br>
+		<label>Contraseña:</label>
+		<input type="password" name="pass" placeholder="Minimo 8 caracteres" minlength="8" required>
+		<br>
+		<label>Fecha de Nacimiento:</label>
+		<input type="date" name="Fecha" required>
+		<br>
+		<label>Nacionalidad:</label>
+		<select>
+			<option> selected disabled> Selecciona un Pais</option>
+			<option>Mexico</option>
+			<option> Estados Unidos</option>
+			<option>España</option>
+			<option>China</option>
+			<option>Hong Kong</option>
+			<option>Rusia</option>
+			<option>Japon</option>
+			<option>Peru</option>
+			<option>Argentina</option>
+			<option>Brazil</option>
+		</select>
+		<br>
+		<label>Escoge tus Pasatiempos:</label>
+		<br>
+		<input type="checkbox" name="Pasatiempos"> Leer <br>
+		<input type="checkbox" name="Pasatiempos"> Escuchar Musica <br>
+		<input type="checkbox" name="Pasatiempos"> Dibujar <br>
+		<input type="checkbox" name="Pasatiempos"> Cantar <br>
+		<input type="checkbox" name="Pasatiempos"> Practicar un Deporte <br>
+		<input type="checkbox" name="Pasatiempos"> Pintar <br>
+		<input type="checkbox" name="Pasatiempos"> Cocinar <br>
+		<br>
+		<label> Genero:</label>
+		<input type="radio" name="sexo"> Hombre
+		<input type="radio" name="sexo"> Mujer
+		<input type="radio" name="sexo"> Prefiero no decirlo
+		<br>
+		<label>Sube tu Fotografia</label>
+		<input type="file" name="archivo" required>
+		<br>
+		<label>Escribe tu mensaje</label> <br>
+		<textarea placeholder="Deja tu mensaje"></textarea>
+		 <br>
+		 <br>
+		 <input type="submit" name="boton" value="Contacta al 602">
+		 <input type="reset" name="Borrar" value="Borrar Campos ">
+		    
+
+	</form>
+	<a href="../index.html">volver</a>
+
+</body>
+</html>
